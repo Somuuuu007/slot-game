@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Slot Game Demo</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <div id="app">
+    <div class="app-layout">
+      <!-- Left Side: Main Game -->
+      <div class="game-area">
+        <h1>🎰 SOMESH SLOTS</h1>
+
+        <div class="slot-machine">
+          <div class="reels-container" id="reels-container">
+            <!-- Reels will be injected here by JS -->
+          </div>
+          <div class="paylines-overlay" id="paylines-overlay"></div>
+        </div>
+
+        <div class="controls">
+          <div class="buttons-container">
+            <button id="auto-btn" class="auto-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="30" height="30">
+                <path
+                  d="M12 4V1L8 5l4 4V6c3.31 0 6 2.69 6 6 0 1.01-.25 1.97-.7 2.8l1.46 1.46C19.54 15.03 20 13.57 20 12c0-4.42-3.58-8-8-8zm0 14c-3.31 0-6-2.69-6-6 0-1.01.25-1.97.7-2.8L5.24 7.74C4.46 8.97 4 10.43 4 12c0 4.42 3.58 8 8 8v3l4-4-4-4v3z" />
+              </svg>
+            </button>
+            <button id="spin-btn" class="spin-btn">SPIN</button>
+          </div>
+          <div class="message-display" id="message-display">Good Luck!</div>
+        </div>
+      </div>
+
+      <!-- Right Side: History Panel -->
+      <div class="history-panel">
+        <h2>Recent Spins</h2>
+        <div class="history-list" id="history-list">
+          <!-- History items injected here -->
+          <div class="empty-history">No spins yet</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>
